@@ -95,7 +95,10 @@ public struct AppRunner<Definition: App> {
             }
             try await (clientRuntime ?? definition.clientRuntime).install(on: webApplication)
             try await definition.services.register(on: webApplication)
-            try await _SceneRenderer.make(definition.body, in: .root(webApplication))
+            try await _SceneRenderer.make(
+                definition.body,
+                in: .root(webApplication, actorSystem: definition.actorSystem)
+            )
             webApplication.lowerPendingRoutes()
             return installation
         } catch {
