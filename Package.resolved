@@ -1,5 +1,5 @@
 {
-  "originHash" : "8535e0c454b6282933aac1827561332478557471fc7560dbdede96da48874ccc",
+  "originHash" : "3382c4d117fe91532f750c18c7cdab63b623555ade18449ecbe34fac282433c4",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -139,8 +139,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/1amageek/swift-html.git",
       "state" : {
-        "revision" : "5668b421d5e2aca0a0308b1a7de12b38a7e7ca0e",
-        "version" : "0.9.1"
+        "revision" : "73879ae3a9e25bf592dcf0b07a5e99e92e519ed2",
+        "version" : "0.9.2"
       }
     },
     {
@@ -283,6 +283,15 @@
       "state" : {
         "revision" : "7502b711c92a17741fa625d722b0ccbd595d8ed1",
         "version" : "1.7.2"
+      }
+    },
+    {
+      "identity" : "swift-web",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/1amageek/swift-web.git",
+      "state" : {
+        "revision" : "13742f781566f05068a947421beac23186ae2399",
+        "version" : "0.2.1"
       }
     },
     {

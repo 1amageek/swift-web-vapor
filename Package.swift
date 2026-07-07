@@ -17,7 +17,7 @@ let package = Package(
     ],
     dependencies: [
         // Switch to the URL + version once swift-web is tagged.
-        .package(path: "../swift-web"),
+        .package(url: "https://github.com/1amageek/swift-web.git", exact: "0.2.1"),
         .package(url: "https://github.com/1amageek/swift-actor-runtime.git", exact: "0.6.0"),
         .package(url: "https://github.com/vapor/vapor.git", revision: "fff4892930e69b49ea2612699bed9583721723dc"),
         .package(url: "https://github.com/vapor/routing-kit.git", from: "5.0.0-beta"),
