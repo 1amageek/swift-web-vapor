@@ -27,7 +27,7 @@ enum VaporRouteLowering {
                 let webResponse: WebResponse
                 do {
                     webResponse = try await handler(webRequest)
-                } catch let abort as SwiftWebHostKit.Abort {
+                } catch let abort as SwiftWebHost.Abort {
                     throw Vapor.Abort(abort.status, reason: abort.reason)
                 }
                 request.storage[SwiftWebHandledResponseKey.self] = webResponse
@@ -41,7 +41,7 @@ enum VaporRouteLowering {
                     webRequest.parameters = parameters(from: request, path: route.path)
                     do {
                         return try await shouldUpgrade(webRequest)
-                    } catch let abort as SwiftWebHostKit.Abort {
+                    } catch let abort as SwiftWebHost.Abort {
                         throw Vapor.Abort(abort.status, reason: abort.reason)
                     }
                 },
