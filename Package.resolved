@@ -1,5 +1,5 @@
 {
-  "originHash" : "3382c4d117fe91532f750c18c7cdab63b623555ade18449ecbe34fac282433c4",
+  "originHash" : "464f0a3f886f4a9680c73c65f0f722def68257b1fa25c71048a5df97d95e5ff4",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -290,8 +290,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/1amageek/swift-web.git",
       "state" : {
-        "revision" : "13742f781566f05068a947421beac23186ae2399",
-        "version" : "0.2.1"
+        "revision" : "b5772aad78effeefc65af97dae67a657c8e7e3d2",
+        "version" : "0.3.0"
       }
     },
     {
